@@ -6,7 +6,7 @@
 ## DOCTYPE
 页面文档类型统一使用HTML5 DOCTYPE
 ```
-<!doctype html>
+<!DOCTYPE html>
 ```
 
 ## 编码
