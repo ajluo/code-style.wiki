@@ -150,7 +150,7 @@ background:#fff;
 ```
 
 ##缩进
-块的内容应该被缩进
+块的内容应该被缩进，推荐使用四个空格来表示缩进
 ```css
 @media screen, projection{
     html{
