@@ -234,7 +234,12 @@ strong 表示重要性强调, 可用于局部或全局, strong强调的是重要
 </html>
 ```
 
-
+## 参考文档
+http://www.w3.org/TR/html4/  
+http://www.w3.org/TR/html5/  
+http://reference.sitepoint.com/html/  
+http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml  
+http://docs.kissyui.com/docs/html/tutorials/styleguide/html-coding-style.html
 
 
 
