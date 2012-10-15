@@ -1,7 +1,7 @@
 > ### css 校验
 除了 css hack 和浏览器私有属性， 推荐使用 [w3c css validator](http://jigsaw.w3.org/css-validator/) 校验其余的代码
 
-# CSS代码规范
+# CSS编码规范
 
 ## id 和类的命名
 为 id 和样式类使用有意义或通用的名字，避免由于 css 命名更改引起的不必要的文档或模板改变
@@ -124,8 +124,6 @@ color:#ebc;
 /* except ie-6 */
 .selector > .child{property:value;} 
 ```
-
-#CSS格式规范
 
 ##属性声明顺序
 推荐按属性相关性排序：块类型/尺寸、内/外边距、文字对齐、字体、颜色、边框、背景及其他属性
