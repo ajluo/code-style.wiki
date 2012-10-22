@@ -244,3 +244,11 @@ html{
 .login-gallery {}
 .login-gallery-other {}
 ```
+
+## 参考文档
+http://www.w3.org/TR/CSS/
+http://reference.sitepoint.com/css/
+http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml  
+http://docs.kissyui.com/docs/html/tutorials/styleguide/css-coding-style.html
+http://nanqiu.github.com/styleguide/
+http://doc.42qu.com/index.html
