@@ -240,9 +240,8 @@ http://www.w3.org/TR/html5/
 http://reference.sitepoint.com/html/  
 http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml  
 http://docs.kissyui.com/docs/html/tutorials/styleguide/html-coding-style.html
-
-
-
+http://nanqiu.github.com/styleguide/
+http://doc.42qu.com/index.html
 
 
 
