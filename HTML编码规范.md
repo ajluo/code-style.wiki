@@ -243,7 +243,7 @@ http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml
 http://docs.kissyui.com/docs/html/tutorials/styleguide/html-coding-style.html  
 http://nanqiu.github.com/styleguide/  
 http://doc.42qu.com/index.html  
-
+http://www.cn-cuckoo.com/2010/10/21/the-design-of-html5-2151.html  
 
 
 
